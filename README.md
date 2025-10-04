@@ -23,9 +23,14 @@
 
 </td>
 </tr>
-</table>
+<tr>
+<td colspan="2" align="center">
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=1DeepanshuPathak1&layout=compact&theme=dark&hide_border=true&bg_color=0D1117&title_color=FFFFFF&text_color=C9D1D9&langs_count=8)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -35,24 +40,11 @@
 
 ---
 
-## Contribution Activity
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=1DeepanshuPathak1&theme=high-contrast&hide_border=true&bg_color=0D1117&color=FFFFFF&line=808080&point=FFFFFF&area=true&area_color=808080)
-
----
-
-## GitHub Trophies
-
-![Trophies](https://github-profile-trophy.vercel.app/?username=1DeepanshuPathak1&theme=darkhub&no-frame=true&no-bg=true&margin-w=4&column=7)
-
----
-
 ## Connect With Me
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_LINKEDIN)
-[![Twitter](https://img.shields.io/badge/Twitter-000000?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com/YOUR_TWITTER)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://yourportfolio.com)
-[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:your.email@example.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepanshu-pathak-a4a29823b/)
+[![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white)](mailto:deepanshu70.2010@gmail.com)
+[![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&logo=google-drive&logoColor=white)](https://drive.google.com/file/d/1W7P5x5VZthwy5SK0dJ-fg17gjwkpUlVr/view?usp=sharing)
 
 ---
 
